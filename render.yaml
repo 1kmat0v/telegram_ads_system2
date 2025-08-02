@@ -1,0 +1,13 @@
+services:
+  - type: worker
+    name: telegram-userbot-system
+    runtime: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python main.py"
+    envVars:
+      - key: API_ID
+        value: "26353217"
+      - key: API_HASH
+        value: "761cb9be5cc97f58c7fdf4fcf5d98d4f"
+      - key: ADMIN_BOT_TOKEN
+        value: "7361085192:AAHihxoNR5ib_iMT7458Css_d7g0ksjeieY"
